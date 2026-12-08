@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariana Miranda</title>
+<meta name="description" content="Mariana Miranda, distributed systems and software engineer in Braga, Portugal. Storage for HPC.">
+<style>
+  :root {
+    --text: #222;
+    --muted: #666;
+    --link: #1a4fa0;
+    --rule: #ddd;
+    --bg: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #ddd; --muted: #999; --link: #8ab4f8; --rule: #333; --bg: #161616; }
+  }
+  body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 22px 80px;
+    font: 17px/1.6 Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  h1 { font-size: 1.9rem; font-weight: normal; margin: 0 0 4px; }
+  h2 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 44px 0 12px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 14px; }
+  .sub { color: var(--muted); margin-bottom: 18px; }
+  .links a { margin-right: 14px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin-bottom: 6px; }
+  .entry { margin-bottom: 20px; }
+  .entry-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .date { color: var(--muted); white-space: nowrap; }
+  .entry p { margin: 2px 0 0; }
+  .entry ul { margin-top: 4px; }
+  .entry li { margin-bottom: 2px; }
+  .skills p { margin-bottom: 6px; }
+  .pubs { list-style: none; padding: 0; }
+  .pubs li { margin-bottom: 16px; }
+  .pubs i { color: var(--muted); }
+  footer { margin-top: 56px; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mariana Miranda</h1>
+  <p class="sub">Distributed systems &amp; software engineer · Braga, Portugal</p>
+  <p class="links">
+    <a href="mailto:marianasamiranda@gmail.com">Email</a>
+    <a href="https://linkedin.com/in/marianasamiranda">LinkedIn</a>
+    <a href="Mariana_Miranda_CV.pdf">CV (PDF)</a>
+  </p>
+</header>
+
+<p>
+  I work on storage infrastructure for supercomputers. Since 2020 I've been a research engineer at
+  <a href="https://www.inesctec.pt">HASLab, INESC TEC</a>, where I design and build systems that keep shared
+  storage fast and predictable when thousands of jobs compete for it. Most of my day-to-day is spent developing,
+  debugging and monitoring them on production machines like Frontera (TACC) and ABCI (AIST). I'm also finishing
+  a PhD on scalable and fault-tolerant storage control for supercomputers.
+</p>
+<p>
+  I'm currently looking for an engineering role working on reliability and scalability problems.
+</p>
+
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="entry-head"><strong>SHIO</strong><span class="date">2021–2023</span></div>
+  <p>
+    A hierarchical control plane that enforces storage QoS on supercomputers, scaling to 100,000 compute
+    nodes with low control cycles. Part of BigHPC, with TACC, UT Austin, Wavecom, MACC and LIP.
+  </p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><strong>S2Dedup</strong><span class="date">2020</span></div>
+  <p>
+    Open-source secure deduplication system built on Intel SGX and SPDK. It resists frequency-analysis attacks
+    while performing on par with less secure approaches. Part of PAStor, with TACC, Hood College and MACC.
+  </p>
+</div>
+
+<h2>Publications</h2>
+<ul class="pubs">
+  <li>
+    A Tale of Scale: Enabling Scalable and Holistic Storage QoS for Exascale HPC Systems<br>
+    <b>M. Miranda</b> et al.<br>
+    <i>ACM/IFIP Middleware, 2026</i>
+  </li>
+  <li>
+    <a href="https://rgmacedo.github.io/files/2024/sc24w-cheferd/sc24w-cheferd-miranda.pdf">Can Current SDS Controllers Scale To Modern HPC Infrastructures?</a><br>
+    <b>M. Miranda</b>, Y. Tanimura, J. Haga, A. Ruhela, S. L. Harrell, J. Cazes, R. Macedo, J. Pereira, J. Paulo<br>
+    <i>SC24 Workshops (IXPUG), 2024</i>
+  </li>
+  <li>
+    <a href="https://arxiv.org/abs/2302.06418">PADLL: Taming Metadata-intensive HPC Jobs Through Dynamic, Application-agnostic QoS Control</a><br>
+    R. Macedo*, <b>M. Miranda</b>*, Y. Tanimura, J. Haga, A. Ruhela, S. L. Harrell, R. T. Evans, J. Pereira, J. Paulo<br>
+    <i>IEEE/ACM CCGrid, 2023</i> · * equal contribution
+  </li>
+  <li>
+    <a href="https://repositorio.inesctec.pt/handle/123456789/14781">Distributed and Dependable Software-Defined Storage Control Plane for HPC</a><br>
+    <b>M. Miranda</b><br>
+    <i>IEEE/ACM CCGrid Workshops, 2023</i>
+  </li>
+  <li>
+    Protecting Metadata Servers From Harm Through Application-level I/O Control<br>
+    R. Macedo, <b>M. Miranda</b>, Y. Tanimura, J. Haga, A. Ruhela, S. L. Harrell, R. T. Evans, J. Paulo<br>
+    <i>IEEE Cluster, 2022</i>
+  </li>
+  <li>
+    S2Dedup: SGX-enabled Secure Deduplication<br>
+    <b>M. Miranda</b>, T. Esteves, B. Portela, J. Paulo<br>
+    <i>ACM SYSTOR, 2021</i>
+  </li>
+</ul>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>Research Engineer</strong>, HASLab – INESC TEC</span><span class="date">Jun 2020 – now</span></div>
+  <ul>
+    <li>Designed and built a hierarchical control plane that enforces storage QoS on supercomputers, scaling to 100,000 compute nodes.</li>
+    <li>Co-developed an I/O control layer that protects shared metadata servers from overload by fairly throttling jobs, with no application changes.</li>
+    <li>Built S2Dedup, an open-source secure deduplication system (Intel SGX, SPDK).</li>
+    <li>Research projects: BigHPC (Jan 2021 – Jun 2023) and PAStor (Jun – Dec 2020).</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>Invited Teaching Assistant</strong>, University of Minho</span><span class="date">Sep 2023 – Feb 2025</span></div>
+  <p>Practical classes for Informatics Laboratories III.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>Research Intern</strong>, TACC, UT Austin</span><span class="date">Oct – Dec 2022</span></div>
+  <p>Built and benchmarked a storage manager prototype on Frontera. Based in Austin, Texas.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>Research Intern</strong>, AIST (remote, Japan)</span><span class="date">Jul – Aug 2022</span></div>
+  <p>Built a tool to orchestrate metadata-heavy workloads so storage performance stays predictable on ABCI.</p>
+</div>
+
+<h2>Education</h2>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>PhD in Computer Science</strong>, Universities of Minho, Aveiro and Porto (MAP-i)</span><span class="date">2021 – completing</span></div>
+  <p>Thesis: Scalable and fault-tolerant storage control for supercomputers.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>MSc in Informatics Engineering</strong>, University of Minho</span><span class="date">2018 – 2020</span></div>
+  <p>Specialization in Distributed Systems and Applications Engineering.</p>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><span><strong>BSc in Informatics Engineering</strong>, University of Minho</span><span class="date">2015 – 2018</span></div>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><strong>Languages:</strong> Python, Bash, C, C++, Java, SQL</p>
+  <p><strong>Areas:</strong> distributed systems, storage systems, reliable systems, data management, scalability, monitoring, HPC</p>
+  <p><strong>Tools:</strong> Git, Docker, gRPC, Slurm, Lustre, Prometheus, Grafana, Elasticsearch, CI/CD, Claude (AI coding)</p>
+  <p><strong>Spoken:</strong> Portuguese (native), English (fluent)</p>
+</div>
+
+<footer>Last updated December 2026.</footer>
+
+</body>
+</html>
