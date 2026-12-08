@@ -27,7 +27,9 @@
   a { color: var(--link); text-decoration: none; border-bottom: 1px solid transparent; }
   a:hover { border-bottom-color: currentColor; }
 
-  header { margin-bottom: 36px; }
+  .top { display: grid; grid-template-columns: 1fr 210px; gap: 36px; align-items: start; }
+  .photo { width: 100%; height: auto; border-radius: 4px; display: block; }
+  header { margin-bottom: 28px; }
   h1 { font-size: 2.1rem; font-weight: normal; letter-spacing: -.01em; margin: 0 0 2px; }
   .sub { color: var(--muted); margin: 0 0 14px; }
   .links { margin: 0; }
@@ -66,6 +68,8 @@
 
   @media (max-width: 600px) {
     body { padding-top: 40px; }
+    .top { grid-template-columns: 1fr; gap: 20px; }
+    .photo { max-width: 260px; }
     .row { grid-template-columns: 1fr; }
     .when { padding-top: 0; }
   }
@@ -73,25 +77,29 @@
 </head>
 <body>
 
-<header>
-  <h1>Mariana Miranda</h1>
-  <p class="sub">Systems engineer · Braga, Portugal</p>
-  <p class="links">
-    <a href="mailto:marianasamiranda@gmail.com">email</a><a href="https://linkedin.com/in/marianasamiranda">linkedin</a><a href="Mariana_Miranda_CV_v1.pdf">cv (pdf)</a>
-  </p>
-</header>
+<div class="top">
+  <div>
+    <header>
+      <h1>Mariana Miranda</h1>
+      <p class="sub">Braga, Portugal</p>
+      <p class="links">
+        <a href="mailto:marianasamiranda@gmail.com">email</a><a href="https://linkedin.com/in/marianasamiranda">linkedin</a><a href="Mariana_Miranda_CV_v1.pdf">cv (pdf)</a>
+      </p>
+    </header>
 
-<p>
-  I build and run distributed storage infrastructure on large supercomputers. Since 2020 I've been a
-  research engineer at <a href="https://www.inesctec.pt">HASLab, INESC TEC</a>, where I work on keeping
-  shared storage fast and predictable when thousands of jobs compete for it. A lot of my time goes into
-  developing, debugging and monitoring these systems on machines like Frontera (TACC) and ABCI (AIST).
-  I've worked with TACC at UT Austin and with AIST in Japan, and I'm finishing a PhD on scalable and
-  fault-tolerant storage control for supercomputers.
-</p>
-<p>
-  I'm looking for an engineering role working on reliability and scalability problems.
-</p>
+    <p>
+      I'm a systems engineer with experience building and operating distributed storage infrastructure
+      on large-scale supercomputers. I focus on reliability, availability and scalability, and most of my
+      work is hands-on: development, troubleshooting, monitoring and automation.
+    </p>
+    <p>
+      Since 2020 I've been a research engineer at <a href="https://www.inesctec.pt">HASLab, INESC TEC</a>,
+      and I've worked internationally with TACC (UT Austin) and AIST (Japan). I'm also finishing a PhD on
+      scalable and fault-tolerant storage control for supercomputers.
+    </p>
+  </div>
+  <img class="photo" src="photo.jpg" alt="Mariana on a forest trail in autumn" width="750" height="1000">
+</div>
 
 <h2>Experience</h2>
 
