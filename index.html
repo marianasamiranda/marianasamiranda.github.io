@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mariana Miranda</title>
 <meta name="description" content="Mariana Miranda, systems engineer in Braga, Portugal. Distributed storage on large-scale supercomputers.">
+<script>
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
 <style>
   :root {
     --text: #242424;
@@ -13,9 +20,15 @@
     --rule: #e2ddd5;
     --bg: #fdfcfa;
   }
-  @media (prefers-color-scheme: dark) {
-    :root { --text: #e2dfda; --muted: #9a958e; --link: #e0a08f; --rule: #34312d; --bg: #1a1917; }
+  :root[data-theme="dark"] { --text: #e2dfda; --muted: #9a958e; --link: #e0a08f; --rule: #34312d; --bg: #1a1917; }
+  :root[data-theme="dark"] { color-scheme: dark; }
+  .theme-toggle {
+    position: absolute; top: 20px; right: 24px;
+    background: none; border: 1px solid var(--rule); border-radius: 999px;
+    color: var(--muted); font: inherit; font-size: .85rem;
+    padding: 3px 12px; cursor: pointer;
   }
+  .theme-toggle:hover { color: var(--link); border-color: var(--link); }
   body {
     max-width: 760px;
     margin: 0 auto;
@@ -76,6 +89,8 @@
 </style>
 </head>
 <body>
+
+<button class="theme-toggle" type="button" aria-label="Switch between light and dark mode"></button>
 
 <div class="top">
   <div>
@@ -255,6 +270,20 @@
 </div>
 
 <footer>Last updated December 2026.</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.querySelector(".theme-toggle");
+    function label() { btn.textContent = root.dataset.theme === "dark" ? "☀ light" : "☾ dark"; }
+    label();
+    btn.addEventListener("click", function () {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      localStorage.setItem("theme", root.dataset.theme);
+      label();
+    });
+  })();
+</script>
 
 </body>
 </html>
